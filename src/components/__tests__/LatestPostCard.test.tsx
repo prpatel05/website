@@ -41,4 +41,18 @@ describe("LatestPostCard", () => {
 
     expect(screen.getByRole("heading", { level: 2, name: latestPost.title })).toBeInTheDocument();
   });
+
+  it("tightens small-screen type without clamping the title", () => {
+    const { container } = render(
+      <MemoryRouter>
+        <LatestPostCard />
+      </MemoryRouter>
+    );
+
+    const title = container.querySelector("a[data-latest-post] h2");
+    expect(title).not.toBeNull();
+    expect(title?.className).toEqual(expect.stringContaining("text-base"));
+    expect(title?.className).toEqual(expect.stringContaining("leading-tight"));
+    expect(title?.className).not.toEqual(expect.stringContaining("line-clamp"));
+  });
 });
