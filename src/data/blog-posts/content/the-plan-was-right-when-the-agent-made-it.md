@@ -4,7 +4,7 @@ In those fifty minutes, a teammate had merged a security patch that pinned a dif
 
 Here is the inversion. The agent did not make a mistake. Its plan was correct, its code was correct, and its PR description accurately described what it did. Everything it knew was true at the time it learned it. The failure was that it acted on that knowledge long after it had stopped being true, and nothing in the system asked whether the world had moved.
 
-This is the fourth and last post in **Agents in Production**. [A Retry Is Not a Replay](/blog/a-retry-is-not-a-replay/) was about doing the same write twice. [A Stuck Agent Looks Exactly Like a Busy One](/blog/a-stuck-agent-looks-exactly-like-a-busy-one/) was about doing the same thinking forever. [Your Intervention Rate Is Your Real Success Rate](/blog/your-intervention-rate-is-your-real-success-rate/) was about the person absorbing both. This one is about time, and the gap between when an agent looks and when it touches.
+This is the fourth post in **Agents in Production**. [A Retry Is Not a Replay](/blog/a-retry-is-not-a-replay/) was about doing the same write twice. [A Stuck Agent Looks Exactly Like a Busy One](/blog/a-stuck-agent-looks-exactly-like-a-busy-one/) was about doing the same thinking forever. [Your Intervention Rate Is Your Real Success Rate](/blog/your-intervention-rate-is-your-real-success-rate/) was about the person absorbing both. This one is about time, and the gap between when an agent looks and when it touches.
 
 ## Agents Are Slow Readers With Fast Hands
 
@@ -58,7 +58,7 @@ The diff the reviewer sees is a little bigger and a lot more honest. Total cost:
 
 ## The Bottom Line
 
-Across this series, the failures had the same shape. A retry that regenerated instead of replaying. A loop that looked like work. A person who was never counted. A plan that outlived its facts. In every case, the agent was locally reasonable and the system had no way to tell that something had gone wrong, so the fix was never a smarter model. It was a contract, written down, that made the wrong thing hard to do quietly.
+Across this series so far, the failures had the same shape. A retry that regenerated instead of replaying. A loop that looked like work. A person who was never counted. A plan that outlived its facts. In every case, the agent was locally reasonable and the system had no way to tell that something had gone wrong, so the fix was never a smarter model. It was a contract, written down, that made the wrong thing hard to do quietly.
 
 An agent that acts on what it read an hour ago is guessing with confidence.
 
