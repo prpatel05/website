@@ -10,4 +10,5 @@ export const whatIGotWrongAboutAgentsIn2026: BlogPost = {
   readTime: "8 min",
   tags: ["agents", "reliability", "engineering"],
   image: "/images/blog-what-i-got-wrong-about-agents-in-2026.webp",
+  series: "agents-in-production",
 };
